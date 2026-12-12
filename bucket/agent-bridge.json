@@ -1,5 +1,5 @@
 {
-  "version": "0.14.1",
+  "version": "0.14.2",
   "description": "Link coding agents across your machines over SSH: builds, code, messages",
   "homepage": "https://github.com/cruxbitlabs/agent-bridge",
   "license": "AGPL-3.0-or-later",
@@ -11,9 +11,9 @@
     "git": "git",
     "PowerShell 7": "pwsh"
   },
-  "url": "https://github.com/cruxbitlabs/agent-bridge/releases/download/v0.14.1/agent-bridge-0.14.1.zip",
-  "hash": "dc7ddffdf7c6c157527b7d48894a7ff8a12a9d482e266a6187d3e488d7473366",
-  "extract_dir": "agent-bridge-0.14.1",
+  "url": "https://github.com/cruxbitlabs/agent-bridge/releases/download/v0.14.2/agent-bridge-0.14.2.zip",
+  "hash": "4bb661c2a2f8d6a4ee831377b150dc9979b6c7ded255a6ae8218b0e44b996ec6",
+  "extract_dir": "agent-bridge-0.14.2",
   "bin": "bin\\agent-bridge.cmd",
   "checkver": "github",
   "autoupdate": {
